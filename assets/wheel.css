@@ -93,3 +93,4 @@ footer{padding:28px max(4vw,16px);color:var(--mut);font-size:14px;border-top:1px
 [hidden]{display:none!important}
 @media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}textarea{min-height:180px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.flinks{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 10px}.flinks a{color:inherit}
